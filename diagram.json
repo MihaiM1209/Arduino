@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "author": "Mustea Mihai",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard-half", "id": "bb1", "top": 45, "left": 156.4, "attrs": {} },
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 73.8,
+      "left": -123.4,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 121.2,
+      "left": 186.2,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 177.05,
+      "left": 209.8,
+      "rotate": 180,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    [ "uno:GND.1", "bb1:bn.1", "black", [ "h67.2", "v86.7" ] ],
+    [ "led1:A", "bb1:4b.f", "", [ "$bb" ] ],
+    [ "led1:C", "bb1:3b.f", "", [ "$bb" ] ],
+    [ "bb1:3b.h", "bb1:bn.2", "black", [ "v0" ] ],
+    [ "r1:1", "bb1:10b.h", "", [ "$bb" ] ],
+    [ "r1:2", "bb1:4b.h", "", [ "$bb" ] ],
+    [ "bb1:10b.j", "uno:13", "green", [ "v67.2", "h-144", "v-105.6" ] ]
+  ],
+  "dependencies": {}
+}

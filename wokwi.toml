@@ -1,0 +1,7 @@
+# Wokwi simulation config – run from VS Code without physical Arduino
+# Build the project first (PlatformIO: Build), then run "Wokwi: Start Simulator"
+
+[wokwi]
+version = 1
+firmware = ".pio/build/uno/firmware.elf"
+elf = ".pio/build/uno/firmware.elf"
