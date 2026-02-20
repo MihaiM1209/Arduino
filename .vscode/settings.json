@@ -1,8 +1,1 @@
-{
-  "C_Cpp.default.configurationProvider": "platformio.platformio-ide",
-  "code-runner.executorMap": {
-    "c": "cd $workspaceRoot && pio run",
-    "cpp": "cd $workspaceRoot && pio run"
-  },
-  "code-runner.runInTerminal": true
-}
+{}

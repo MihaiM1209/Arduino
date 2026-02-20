@@ -1,0 +1,9 @@
+Lab 1.2: User Interaction - LCD + Keypad (STDIO)
+
+Project Structure:
+- LCDIO.h/cpp: LCD display control via I2C
+- ledControl.h/cpp: LED indicator control (green/red)
+- UART.h/cpp: UART serial communication utilities
+- KeypadController.h/cpp: 4x4 keypad input handling
+- StdioBridge.h/cpp: STDIO redirection (printf->LCD, scanf<-keypad)
+

@@ -1,0 +1,8 @@
+# Wokwi simulation config for Lab 1.2 (Arduino Uno)
+# Build first: pio run -e uno
+# Then run the Wokwi simulation (VS Code: Wokwi simulator, or upload diagram to wokwi.com)
+
+[wokwi]
+version = 1
+firmware = ".pio/build/uno/firmware.hex"
+elf = ".pio/build/uno/firmware.elf"
